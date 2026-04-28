@@ -13,7 +13,7 @@ The app runs on Web (Chrome) using Flutter.
 - Navigation to Home Screen after successful login
 - Simple and responsive UI design
 
-## 💻 Tech Stack
+##  Tech Stack
 - Flutter
 - Dart
 - Flutter Web (Chrome)
